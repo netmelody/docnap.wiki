@@ -1,17 +1,5 @@
-=== Release 0.1 (Targeted September, 1 2009): ===
+= Release Notes for TortoiseHg =
 
-**0.1 architectural changes**
+This wiki page contains change information, for those who are interested in the bugs that have been fixed, and the features that have been added in the current version.
 
-# Build scripts and packaging
-# Establish repository layout, release branch etc.
-
-**0.1 Features**
-
-# Add a document to the DMS
-# List documents in the DMS
-# Edit properties of an indexed document (e.g. title)
-# Allow Tags to be applied to documents
-# List documents by tag
-
-If you have a strong desire for a feature that isn't on this list, then please raise a feature request through the issue tracker.
-
+NO RELEASES YET!
