@@ -1,0 +1,6 @@
+= Docnap FAQ =
+
+<<toc>>
+
+=== What is Docnap? ===
+Docnap is a Document Management System designed for the home user.
