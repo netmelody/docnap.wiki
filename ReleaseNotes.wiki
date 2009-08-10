@@ -1,4 +1,4 @@
-= Release Notes for TortoiseHg =
+= Release Notes for DocNap =
 
 This wiki page contains change information, for those who are interested in the bugs that have been fixed, and the features that have been added in the current version.
 
