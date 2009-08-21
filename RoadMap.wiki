@@ -6,9 +6,8 @@
 # Establish repository layout, release branch etc.
 
 **0.1 Features**
-
+<<milestone release 0.1>>
 # Add a document to the DMS
-# List documents in the DMS
 # Edit properties of an indexed document (e.g. title)
 # Retrieve an indexed document from the DMS
 # Allow Tags to be applied to documents
