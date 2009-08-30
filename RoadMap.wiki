@@ -1,11 +1,4 @@
 === Release 0.1 (Targeted September, 1 2009): ===
-
-**0.1 architectural changes**
-
-# Build scripts and packaging
-# Establish repository layout, release branch etc.
-
-**0.1 Features**
 <<milestone release 0.1>>
 
 If you have a strong desire for a feature that isn't on this list, then please raise a feature request through the issue tracker.
