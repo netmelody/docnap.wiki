@@ -7,11 +7,6 @@
 
 **0.1 Features**
 <<milestone release 0.1>>
-# Add a document to the DMS
-# Edit properties of an indexed document (e.g. title)
-# Retrieve an indexed document from the DMS
-# Allow Tags to be applied to documents
-# List documents by tag
 
 If you have a strong desire for a feature that isn't on this list, then please raise a feature request through the issue tracker.
 
