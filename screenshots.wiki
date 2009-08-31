@@ -2,3 +2,7 @@
 === Main Application ===
 
 {{screenshots/main.png}}
+
+=== Document Properties ===
+
+{{screenshots/document.png}}
