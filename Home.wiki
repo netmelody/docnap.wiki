@@ -25,4 +25,4 @@ early days
 
 <<toc FAQ>>
 
-See also the open [[http://bitbucket.org/docnap/default/issues/?kind=bug&status=open|bug list]]
+See also the open [[http://bitbucket.org/scarytom/docnap/default/issues/?kind=bug&status=open|bug list]]
