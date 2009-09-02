@@ -26,9 +26,3 @@ early days
 <<toc FAQ>>
 
 See also the open [[http://bitbucket.org/docnap/default/issues/?kind=bug&status=open|bug list]]
-
-== TODO ==
-
-Visit the **[[developers/TODO|TODO]]** page.
-
-For contributing to the wiki, look [[wiki|here]].
