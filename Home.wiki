@@ -2,7 +2,7 @@
 
 Docnap is a simple Document Management System (DMS) designed for home use. Docnap is designed to provide an easy way to maintain a digital record of your home filing system of paper documents.
 
-=== [[install|Download]] | [[ReleaseNotes]] | [[screenshots|Screenshots]] | [[RoadMap]] ===
+=== [[Download]] | [[ReleaseNotes]] | [[screenshots|Screenshots]] | [[RoadMap]] ===
 
 [[screenshots|{{screenshots/spread.png}}]]
 
