@@ -3,7 +3,7 @@
 === Standalone Rich-client Application ===
 You are encouraged to use the latest platform-independent release. Releases take the form of a single executable jar file, containing all required components.
 
-* [[http://bitbucket.org/scarytom/docnap/downloads/docnap-swingclient-standalone-0.2.jar|0.2]]
-* [[http://bitbucket.org/scarytom/docnap/downloads/docnap-swingclient-standalone-0.1.jar|0.1]] **latest**
+* [[http://bitbucket.org/scarytom/docnap/downloads/docnap-swingclient-standalone-0.2.jar|0.2]] **latest**
+* [[http://bitbucket.org/scarytom/docnap/downloads/docnap-swingclient-standalone-0.1.jar|0.1]]
 
 For all available downloads, see [[http://bitbucket.org/scarytom/docnap/downloads/|here]]
