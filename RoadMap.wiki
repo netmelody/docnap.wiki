@@ -1,7 +1,7 @@
 If you have a strong desire for a feature that isn't on this list, then please raise a feature request through the issue tracker.
 
-=== Release 0.2 (Targeted October, 1 2009): ===
-<<milestone release 0.2>>
-
 === Release 0.3 (Targeted November, 1 2009): ===
 <<milestone release 0.3>>
+
+=== Release 0.4 (Targeted December, 1 2009): ===
+<<milestone release 0.4>>
