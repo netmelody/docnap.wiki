@@ -8,6 +8,7 @@ Docnap is a simple Document Management System (DMS) designed for home use. Docna
 
 == News ==
 
+* 2009-10-01: Docnap 0.2 released
 * 2009-09-30: Docnap 0.1 released
 * 2009-08-07: Docnap Wiki launched
 
