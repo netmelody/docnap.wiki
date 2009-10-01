@@ -2,6 +2,11 @@
 
 This wiki page contains change information, for those who are interested in the bugs that have been fixed, and the features that have been added in the current version.
 
+== Release 0.2 ==
+
+Added more features.
+<<milestone release 0.2>>
+
 == Release 0.1 ==
 
 0.1 is the first ever release of Docnap
