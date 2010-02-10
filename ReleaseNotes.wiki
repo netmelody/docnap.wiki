@@ -1,6 +1,6 @@
 = Release Notes for Docnap =
 
-This wiki page contains change information, for those who are interested in the bugs that have been fixed, and the features that have been added in the current version.
+This page contains change information for those who are interested in the bugs that have been fixed, and the features that have been added, in the current version.
 
 == Release 0.2 ==
 
@@ -10,16 +10,4 @@ Added more features.
 == Release 0.1 ==
 
 0.1 is the first ever release of Docnap
-
-=== Bug Fixes ===
-none
-
-=== Enhancements ===
-
-* <<issue 1>>
-* <<issue 2>>
-* <<issue 3>>
-* <<issue 4>>
-* <<issue 5>>
-* <<issue 7>>
-* <<issue 8>>
+<<milestone release 0.1>>
