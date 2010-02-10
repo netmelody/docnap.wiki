@@ -8,6 +8,7 @@ Docnap is a simple Document Management System (DMS) designed for home use. Docna
 
 == News ==
 
+* 2010-01-30: A second developer joins the project.
 * 2009-10-01: Docnap 0.2 released
 * 2009-09-30: Docnap 0.1 released
 * 2009-08-07: Docnap Wiki launched
@@ -18,10 +19,11 @@ Docnap is a simple Document Management System (DMS) designed for home use. Docna
 == Bugs and Feature Requests ==
 
 Please use the bitbucket issue tracker (above tab) to submit bugs and feature requests.
+
 See also the [[http://bitbucket.org/scarytom/docnap/issues/?kind=bug&status=open&status=new|bug list]] and the [[http://bitbucket.org/scarytom/docnap/issues/?kind=enhancement&status=open&status=new|feature list]]
 
 == Documentation ==
-early days
+As yet there is no formal documentation for the application. I guess there will be some at some point, although hopefully it will be simple enough to use without too much help. Some technical documentation of the architecture might happen too.
 
 ==== FAQ ====
 
