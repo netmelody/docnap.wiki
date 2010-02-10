@@ -18,6 +18,7 @@ Docnap is a simple Document Management System (DMS) designed for home use. Docna
 == Bugs and Feature Requests ==
 
 Please use the bitbucket issue tracker (above tab) to submit bugs and feature requests.
+See also the [[http://bitbucket.org/scarytom/docnap/issues/?kind=bug&status=open&status=new|bug list]] and the [[http://bitbucket.org/scarytom/docnap/issues/?kind=enhancement&status=open&status=new|feature list]]
 
 == Documentation ==
 early days
@@ -26,4 +27,3 @@ early days
 
 <<toc FAQ>>
 
-See also the open [[http://bitbucket.org/scarytom/docnap/issues/?kind=bug&status=open&status=new|bug list]]
