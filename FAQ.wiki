@@ -4,3 +4,6 @@
 
 === What is Docnap? ===
 Docnap is a Document Management System designed for the home user.
+
+=== Why aren't there any other questions? ===
+Docnap is a very juvenile application, without many users yet. As such, there haven't really been any questions, let alone frequently asked ones (the first question was a guess).
